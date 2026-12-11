@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Issue Shorts Uploader</title>
+<meta name="description" content="How Issue Shorts Uploader accesses, uses, stores and shares Google user data.">
+<style>
+  :root { color-scheme: light dark; --fg: #1c1d1f; --muted: #5c6066; --line: #dfe1e5; --link: #0b57d0; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8eaed; --muted: #a2a7ae; --line: #3a3d42; --link: #8ab4f8; --bg: #17181a; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  main, footer { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+  main { padding-top: 56px; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 12px; }
+  h2 { font-size: 18px; margin: 36px 0 8px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  .lead { color: var(--muted); }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  a { color: var(--link); }
+  footer { margin-top: 48px; padding-top: 16px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="lead">Issue Shorts Uploader · Effective 11 December 2026</p>
+
+  <p><a href="./">Issue Shorts Uploader</a> is a personal tool that its owner runs on the owner's own computer to upload videos to the owner's own YouTube channel. It is not a service for other people, and it has no users other than its owner. This page describes how the tool accesses, uses, stores and shares Google user data.</p>
+  <p lang="ko">이 프로그램은 주인이 자기 컴퓨터에서 실행해 본인 유튜브 채널에 영상을 올리는 개인용 도구입니다. Google에서 받은 정보는 주인의 컴퓨터에만 저장되며, 누구에게도 팔거나 넘기지 않습니다.</p>
+
+  <h2>Data the tool accesses</h2>
+  <p>The tool uses YouTube API Services. With the owner's consent on Google's permission screen it receives:</p>
+  <ul>
+    <li>the basic public profile of the YouTube channel that was connected, of which the tool keeps only the channel's id and name (<code>youtube.readonly</code>);</li>
+    <li>for videos the tool itself uploaded: the video's public details and its processing and visibility status, of which the tool keeps the status and compares the description with what it sent (<code>youtube.readonly</code>);</li>
+    <li>access and refresh tokens that Google issues so the tool can upload videos (<code>youtube.upload</code>).</li>
+  </ul>
+  <p>It does not read comments, viewers, subscribers, analytics, e-mail, contacts or any other Google data.</p>
+
+  <h2>How the data is used</h2>
+  <ul>
+    <li>To upload the owner's videos to the connected channel with their title, description and tags.</li>
+    <li>To check, after an upload, that the video was processed and has the visibility and description that were asked for.</li>
+    <li>To tell the owner, on the owner's own computer or by a notice sent to the owner, when an upload failed or did not turn out as asked.</li>
+  </ul>
+  <p>The data is not used for advertising, profiling, or training machine-learning models.</p>
+
+  <h2>Where the data is stored</h2>
+  <p>Tokens, the channel id and name, and a short record of each upload (video id, link, time, title, status) are kept in files on the owner's computer. The token file is readable only by the owner's user account. The tool has no server and no database. Tokens are sent only to Google. A failure notice sent to the owner can include a video's link and status, and nothing else received from Google.</p>
+
+  <h2>Sharing</h2>
+  <p>The data is not sold, rented, or transferred to anyone. The videos the owner uploads become visible on YouTube according to the visibility the owner chose.</p>
+  <p>Issue Shorts Uploader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Keeping and deleting data</h2>
+  <p>The files stay on the owner's computer until the owner deletes them. Access can be withdrawn at any time on Google's <a href="https://myaccount.google.com/permissions">third-party access page</a>; after that the stored tokens stop working.</p>
+
+  <h2>YouTube and Google terms</h2>
+  <p>Because the tool uses YouTube API Services, its use is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>This website</h2>
+  <p>This site sets no cookies and runs no analytics. It is hosted on GitHub Pages; GitHub may log visits as described in its own privacy statement.</p>
+
+  <h2>Changes and contact</h2>
+  <p>Changes to this policy are published on this page with a new effective date. Questions can be sent by <a href="https://github.com/sueun-dev/issue-shorts-uploader/issues">opening an issue</a>.</p>
+</main>
+<footer>
+  <a href="./">Issue Shorts Uploader</a> ·
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ·
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+</footer>
+</body>
+</html>
