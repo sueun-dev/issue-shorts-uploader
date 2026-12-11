@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Issue Shorts Uploader</title>
+<meta name="description" content="A personal tool that uploads its owner's short videos to the owner's own YouTube channel.">
+<style>
+  :root { color-scheme: light dark; --fg: #1c1d1f; --muted: #5c6066; --line: #dfe1e5; --link: #0b57d0; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8eaed; --muted: #a2a7ae; --line: #3a3d42; --link: #8ab4f8; --bg: #17181a; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  main, footer { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+  main { padding-top: 56px; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 12px; }
+  h2 { font-size: 18px; margin: 36px 0 8px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  .lead { font-size: 18px; color: var(--muted); }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  a { color: var(--link); }
+  footer { margin-top: 48px; padding-top: 16px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Issue Shorts Uploader</h1>
+  <p class="lead">A personal command-line tool that uploads short videos made by its owner to the owner's own YouTube channel.</p>
+  <p lang="ko">직접 만든 쇼츠 영상을 본인의 유튜브 채널에 올리는 개인용 프로그램입니다. 다른 사람에게 제공하는 서비스가 아닙니다.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Uploads a finished video file to the owner's YouTube channel, together with its title, description and tags.</li>
+    <li>Reads back the channel's name and the uploaded video's processing and visibility status, to confirm the upload went through as intended.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>Only its owner. It runs on the owner's computer, is not offered to the public as a service, and has no sign-up, user accounts or payments.</p>
+
+  <h2>Google account access</h2>
+  <p>The tool uses YouTube API Services. When the owner connects a channel, Google asks for consent to two permissions:</p>
+  <ul>
+    <li><strong>Manage your YouTube videos</strong> (<code>youtube.upload</code>): used to upload videos.</li>
+    <li><strong>View your YouTube account</strong> (<code>youtube.readonly</code>): used to read the channel's name and the status of the videos it uploaded.</li>
+  </ul>
+  <p>How this information is handled is described in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions can be sent by <a href="https://github.com/sueun-dev/issue-shorts-uploader/issues">opening an issue</a>.</p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a> ·
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ·
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+</footer>
+</body>
+</html>
